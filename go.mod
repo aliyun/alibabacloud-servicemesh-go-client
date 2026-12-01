@@ -3,7 +3,7 @@ module istio.io/client-go
 go 1.25.0
 
 require (
-	istio.io/api v1.30.3-0.20260710004328-2e43f07b30b6
+	istio.io/api v1.31.3-0.20261021173654-6bc70d5e00c2
 	k8s.io/apimachinery v0.35.0
 	k8s.io/client-go v0.35.0
 	sigs.k8s.io/structured-merge-diff/v4 v4.7.0
@@ -64,4 +64,4 @@ require (
 	sigs.k8s.io/yaml v1.6.0 // indirect
 )
 
-replace istio.io/api => github.com/aliyun/alibabacloud-servicemesh-api v0.0.0-20260717031725-7a64c7a72cff
+replace istio.io/api => github.com/aliyun/alibabacloud-servicemesh-api v0.0.0-20261201125044-b35d5e511c65
